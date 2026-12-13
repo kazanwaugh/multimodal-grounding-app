@@ -1,0 +1,11 @@
+Prototype excerpts kept for the audit.
+
+Overlay sketch:
+  const y = ymin / 1000 * containerHeight;
+  const x = xmin / 1000 * containerWidth;
+
+Streaming sketch:
+  for (const match of chunk.matchAll(tagPattern)) publishBox(match);
+
+Audio sketch:
+  files = {"file": ("recording.wav", audio_bytes, "audio/wav")}
